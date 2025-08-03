@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+*/db.sqlite3
+media/
+staticfiles/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Python virtualenv
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Mac/Windows files
+.DS_Store
+Thumbs.db
+
+# Compiled source #
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.zip
+*.csv
+*.keras
+*.zip
+# Ignore all images in the data/ directory
+data/*/*.jpg
+data/*/*.jpeg
+data/*/*.png
+data/*/*.gif
+
+
+# Ignore SQLite database
+**/db.sqlite3
+# Notebooks (optional if you don’t want to track output)
+# *.ipynb
+# Exclude saved models and large zip files
+# Ignore everything inside ai_server/saved_models/
+ai_server/saved_models/**
+
+# Ignore any data.zip file in any subdirectory
+**/data.zip
+
+
+

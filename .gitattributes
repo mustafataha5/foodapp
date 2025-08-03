@@ -1,0 +1,29 @@
+# Set the default behavior to automatically normalize line endings
+* text=auto
+
+# Jupyter notebooks
+*.ipynb text
+
+# Source code (normalize line endings)
+*.py text
+*.html text
+*.css text
+*.js text
+*.scss text
+*.json text
+*.csv text
+
+# Binary files (keep as-is)
+*.svg binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.otf binary
+*.mp4 binary
+*.mp3 binary
+
+
